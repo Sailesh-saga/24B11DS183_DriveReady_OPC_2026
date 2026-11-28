@@ -11,7 +11,7 @@ from langchain_groq import ChatGroq
 import gspread
 from google.auth import default
 
-os.environ["GROQ_API_KEY"] = userdata.get("Groq")
+os.environ["GROQ_API_KEY"] = userdata.get("GROQ_API_KEY")
 llm = ChatGroq(model="openai/gpt-oss-20b", temperature=0.2, max_retries=3)
 
 auth.authenticate_user()
@@ -115,7 +115,7 @@ def chat(text: str) -> str:
 
 
 print(chat("Are you open on Sunday? What is the monthly membership fee?"))
-print(chat("I'm Hansitha. Please enroll me in 2 monthly membership periods starting 28 Nov, and I want a trainer."))
+print(chat("I'm Sailesh. Please enroll me in 2 monthly membership periods starting 28 Nov, and I want a trainer."))
 
 # Inspect full trace (HumanMessage -> AIMessage tool_calls -> ToolMessage -> final AIMessage)
 for m in history:
