@@ -10,7 +10,7 @@ from google.colab import userdata
 from openai import OpenAI
 
 client = OpenAI(
-    api_key=userdata.get("Groq"),                 # reuse the same Colab secret name as the source project
+    api_key=userdata.get("GROQ_API_KEY"),                 # reuse the same Colab secret name as the source project
     base_url="https://api.groq.com/openai/v1",  # send requests to Groq
 )
 
